@@ -1,0 +1,133 @@
+﻿{
+    "source": "DIALOG",
+    "scene": "1 - A(Lobby)",
+    "componentType": "DialogueSystem",
+    "dialogueLines": [
+        {
+            "text": "Откуда ты вообще взялся?.. Не похож на местных. Местные боятся раздома, да и за барьер в жизни не выходят ",
+            "useVoice": false,
+            "voiceClipPath": "",
+            "useCustomTextSettings": false,
+            "textSpeed": 0.029999999329447748,
+            "commaPause": 0.10000000149011612,
+            "dotPause": 0.30000001192092898,
+            "emotionPath": "Assets/Texture/Текстуры2.psd",
+            "translations": [
+                {
+                    "languageCode": "English",
+                    "text": "Where did you even come from?.. You don't look like a local. The locals are afraid of the rift, and they'd never step beyond the barrier in their lives."
+                }
+            ],
+            "choices": [],
+            "useEvent": false
+        },
+        {
+            "text": "Неважно. Все равно теперь ты тут и  уже ничего не изменить.",
+            "useVoice": false,
+            "voiceClipPath": "",
+            "useCustomTextSettings": false,
+            "textSpeed": 0.029999999329447748,
+            "commaPause": 0.10000000149011612,
+            "dotPause": 0.30000001192092898,
+            "emotionPath": "Assets/Texture/Текстуры2.psd",
+            "translations": [
+                {
+                    "languageCode": "English",
+                    "text": "It doesn't matter. You're here now anyway, and there's nothing to be done about it."
+                }
+            ],
+            "choices": [],
+            "useEvent": false
+        },
+        {
+            "text": "Ну, раз ты пришёл, значит тебе всё же нужно задание...",
+            "useVoice": false,
+            "voiceClipPath": "",
+            "useCustomTextSettings": false,
+            "textSpeed": 0.029999999329447748,
+            "commaPause": 0.10000000149011612,
+            "dotPause": 0.30000001192092898,
+            "emotionPath": "Assets/Texture/Текстуры2.psd",
+            "translations": [
+                {
+                    "languageCode": "English",
+                    "text": "Well, since you came, I suppose you do need a task after all..."
+                }
+            ],
+            "choices": [],
+            "useEvent": false
+        },
+        {
+            "text": "Достанешь мне один Камень Скверны... Его дают в местном культе при вступлении в неё.",
+            "useVoice": false,
+            "voiceClipPath": "",
+            "useCustomTextSettings": false,
+            "textSpeed": 0.029999999329447748,
+            "commaPause": 0.10000000149011612,
+            "dotPause": 0.30000001192092898,
+            "emotionPath": "Assets/Texture/Текстуры2.psd",
+            "translations": [
+                {
+                    "languageCode": "English",
+                    "text": "Get me a Corruption Stone... They give them out at the local cult when you join it."
+                }
+            ],
+            "choices": [],
+            "useEvent": false
+        },
+        {
+            "text": "Чтобы получить его тебе нужно постараться, так как культисты не очень любят чужаков. Возможно попросят доказать твою решимость вступить в их культ.",
+            "useVoice": false,
+            "voiceClipPath": "",
+            "useCustomTextSettings": false,
+            "textSpeed": 0.029999999329447748,
+            "commaPause": 0.10000000149011612,
+            "dotPause": 0.30000001192092898,
+            "emotionPath": "Assets/Texture/Текстуры2.psd",
+            "translations": [
+                {
+                    "languageCode": "English",
+                    "text": "To get it, you'll have to make an effort—the cultists aren't too fond of outsiders. They might ask you to prove your resolve to join their cult."
+                }
+            ],
+            "choices": [],
+            "useEvent": false
+        },
+        {
+            "text": "Принимают заявки накриты, одеты они в синие и зелёные халаты. Они одни из самых низких по рангу участников культа, хотя все равно считают себя очень важными.",
+            "useVoice": false,
+            "voiceClipPath": "",
+            "useCustomTextSettings": false,
+            "textSpeed": 0.029999999329447748,
+            "commaPause": 0.10000000149011612,
+            "dotPause": 0.30000001192092898,
+            "emotionPath": "Assets/Texture/Текстуры2.psd",
+            "translations": [
+                {
+                    "languageCode": "English",
+                    "text": "They take applications. They're dressed in blue and green robes. They're among the lowest-ranked members of the cult, though they still think very highly of themselves."
+                }
+            ],
+            "choices": [],
+            "useEvent": true
+        },
+        {
+            "text": "Вступишь - получишь камень - дашь мне его - получишь своё оружие.",
+            "useVoice": false,
+            "voiceClipPath": "",
+            "useCustomTextSettings": false,
+            "textSpeed": 0.05000000074505806,
+            "commaPause": 0.10000000149011612,
+            "dotPause": 0.30000001192092898,
+            "emotionPath": "Assets/Texture/Текстуры2.psd",
+            "translations": [
+                {
+                    "languageCode": "English",
+                    "text": "Join—get the stone—give it to me—get your weapon."
+                }
+            ],
+            "choices": [],
+            "useEvent": true
+        }
+    ]
+}

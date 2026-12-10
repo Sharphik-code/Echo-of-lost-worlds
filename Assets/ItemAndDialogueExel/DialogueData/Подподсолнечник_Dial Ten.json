@@ -1,0 +1,25 @@
+﻿{
+    "source": "Подподсолнечник/Dial Ten",
+    "scene": "1 - A(Lobby)",
+    "componentType": "DialogueSystem",
+    "dialogueLines": [
+        {
+            "text": "На.",
+            "useVoice": false,
+            "voiceClipPath": "",
+            "useCustomTextSettings": false,
+            "textSpeed": 0.05000000074505806,
+            "commaPause": 0.10000000149011612,
+            "dotPause": 0.30000001192092898,
+            "emotionPath": "Assets/Texture/Подподсолнечник.png",
+            "translations": [
+                {
+                    "languageCode": "English",
+                    "text": "Here."
+                }
+            ],
+            "choices": [],
+            "useEvent": true
+        }
+    ]
+}

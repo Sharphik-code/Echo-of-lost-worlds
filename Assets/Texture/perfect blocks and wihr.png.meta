@@ -1,0 +1,1527 @@
+fileFormatVersion: 2
+guid: 3dd077268aed65942be1cac0a86efb46
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6537698683769691145
+    second: perfect blocks and wihr_0
+  - first:
+      213: -1491972193732653941
+    second: perfect blocks and wihr_1
+  - first:
+      213: 4782600607957665637
+    second: perfect blocks and wihr_2
+  - first:
+      213: -1073987479426298896
+    second: perfect blocks and wihr_3
+  - first:
+      213: -1938717085339981467
+    second: perfect blocks and wihr_4
+  - first:
+      213: 1810854133016928654
+    second: perfect blocks and wihr_5
+  - first:
+      213: 5329128349368813829
+    second: perfect blocks and wihr_6
+  - first:
+      213: -1620141866053236605
+    second: perfect blocks and wihr_7
+  - first:
+      213: 4267608705509711532
+    second: perfect blocks and wihr_8
+  - first:
+      213: 7903650379363809812
+    second: perfect blocks and wihr_9
+  - first:
+      213: 3134077370099477886
+    second: perfect blocks and wihr_10
+  - first:
+      213: 6829959158632048339
+    second: perfect blocks and wihr_11
+  - first:
+      213: -2960339440539954018
+    second: perfect blocks and wihr_12
+  - first:
+      213: 1229602727099549639
+    second: perfect blocks and wihr_13
+  - first:
+      213: 8324033227672192137
+    second: perfect blocks and wihr_14
+  - first:
+      213: -4886711387387573836
+    second: perfect blocks and wihr_15
+  - first:
+      213: -8841247219476803608
+    second: perfect blocks and wihr_16
+  - first:
+      213: 8572992471154057697
+    second: perfect blocks and wihr_17
+  - first:
+      213: -2606934393573025236
+    second: perfect blocks and wihr_18
+  - first:
+      213: -7561451926231219535
+    second: perfect blocks and wihr_19
+  - first:
+      213: -32745172675567109
+    second: perfect blocks and wihr_20
+  - first:
+      213: 351348546239789695
+    second: perfect blocks and wihr_21
+  - first:
+      213: -6683521601295876989
+    second: perfect blocks and wihr_22
+  - first:
+      213: 3889158630517673402
+    second: perfect blocks and wihr_23
+  - first:
+      213: -8909788871373862413
+    second: perfect blocks and wihr_24
+  - first:
+      213: -4051378602110545425
+    second: perfect blocks and wihr_25
+  - first:
+      213: 3483204320125681863
+    second: perfect blocks and wihr_26
+  - first:
+      213: -1406438251346638392
+    second: perfect blocks and wihr_27
+  - first:
+      213: 1326829709465580432
+    second: perfect blocks and wihr_28
+  - first:
+      213: -5892833551555972086
+    second: perfect blocks and wihr_29
+  - first:
+      213: 8054712021803412913
+    second: perfect blocks and wihr_30
+  - first:
+      213: -776866251962788500
+    second: perfect blocks and wihr_31
+  - first:
+      213: -4654628256676852397
+    second: perfect blocks and wihr_32
+  - first:
+      213: 4090453716387438248
+    second: perfect blocks and wihr_33
+  - first:
+      213: 6588032527639837931
+    second: perfect blocks and wihr_34
+  - first:
+      213: -7757736984126934504
+    second: perfect blocks and wihr_35
+  - first:
+      213: -6850383003040849822
+    second: perfect blocks and wihr_36
+  - first:
+      213: -3868099026717390651
+    second: perfect blocks and wihr_37
+  - first:
+      213: 5672590362655567029
+    second: perfect blocks and wihr_38
+  - first:
+      213: -7993679463109660022
+    second: perfect blocks and wihr_39
+  - first:
+      213: -3966018180979495161
+    second: perfect blocks and wihr_40
+  - first:
+      213: 5031533731152456888
+    second: perfect blocks and wihr_41
+  - first:
+      213: -7499789160660831907
+    second: perfect blocks and wihr_42
+  - first:
+      213: -4805948839432819427
+    second: perfect blocks and wihr_43
+  - first:
+      213: 6505024308111440498
+    second: perfect blocks and wihr_44
+  - first:
+      213: 3596215182124052700
+    second: perfect blocks and wihr_45
+  - first:
+      213: -9039503351647691544
+    second: perfect blocks and wihr_46
+  - first:
+      213: -3817063006925659796
+    second: perfect blocks and wihr_47
+  - first:
+      213: 1000585795242070631
+    second: perfect blocks and wihr_48
+  - first:
+      213: 2017870415939418316
+    second: perfect blocks and wihr_49
+  - first:
+      213: -938351435643335994
+    second: perfect blocks and wihr_50
+  - first:
+      213: 1336933616116381941
+    second: perfect blocks and wihr_51
+  - first:
+      213: -2268440796190145724
+    second: perfect blocks and wihr_52
+  - first:
+      213: 2429832598089460274
+    second: perfect blocks and wihr_53
+  - first:
+      213: -2753288546469603174
+    second: perfect blocks and wihr_54
+  - first:
+      213: -7833109490080380164
+    second: perfect blocks and wihr_55
+  - first:
+      213: 3119800240037237966
+    second: perfect blocks and wihr_56
+  - first:
+      213: 8592540523158398237
+    second: perfect blocks and wihr_57
+  - first:
+      213: 4727970766883178474
+    second: perfect blocks and wihr_58
+  - first:
+      213: 7476321416167306340
+    second: perfect blocks and wihr_59
+  - first:
+      213: -2015375736099999894
+    second: perfect blocks and wihr_60
+  - first:
+      213: -2370636666548525572
+    second: perfect blocks and wihr_61
+  - first:
+      213: 939700512724354871
+    second: perfect blocks and wihr_62
+  - first:
+      213: -1697151742566680978
+    second: perfect blocks and wihr_63
+  - first:
+      213: -1989023127355482817
+    second: perfect blocks and wihr_64
+  - first:
+      213: 6587672778847153636
+    second: perfect blocks and wihr_65
+  - first:
+      213: -989985265590977308
+    second: perfect blocks and wihr_66
+  - first:
+      213: 5515617169741459779
+    second: perfect blocks and wihr_67
+  - first:
+      213: 4530319758271906746
+    second: perfect blocks and wihr_68
+  - first:
+      213: 7464881987088301395
+    second: perfect blocks and wihr_69
+  - first:
+      213: -8438766499850829189
+    second: perfect blocks and wihr_70
+  - first:
+      213: -2712927767347428355
+    second: perfect blocks and wihr_71
+  - first:
+      213: -4811415494941146344
+    second: perfect blocks and wihr_72
+  - first:
+      213: 6919743468230451584
+    second: perfect blocks and wihr_73
+  - first:
+      213: 1103295395066017327
+    second: perfect blocks and wihr_74
+  - first:
+      213: -969678191147189118
+    second: perfect blocks and wihr_75
+  - first:
+      213: -3984900499268705014
+    second: perfect blocks and wihr_76
+  - first:
+      213: 6550036990779560665
+    second: perfect blocks and wihr_77
+  - first:
+      213: 3095472063623898665
+    second: perfect blocks and wihr_78
+  - first:
+      213: -1062538440561575618
+    second: perfect blocks and wihr_79
+  - first:
+      213: 3222732367644873278
+    second: perfect blocks and wihr_80
+  - first:
+      213: 5062027718412799349
+    second: perfect blocks and wihr_81
+  - first:
+      213: -3099366193928680447
+    second: perfect blocks and wihr_82
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 4
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: perfect blocks and wihr_0
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 478
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90c91ae80529aba50800000000000000
+      internalID: 6537698683769691145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perfect blocks and wihr_1
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 478
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8c0ec1d1337b4be0800000000000000
+      internalID: -1491972193732653941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perfect blocks and wihr_2
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 478
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56742e3e9e53f5240800000000000000
+      internalID: 4782600607957665637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perfect blocks and wihr_3
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 478
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fb0493e31e6811f0800000000000000
+      internalID: -1073987479426298896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perfect blocks and wihr_4
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 478
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5696458251b4815e0800000000000000
+      internalID: -1938717085339981467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perfect blocks and wihr_5
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 478
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e81a58a5d32712910800000000000000
+      internalID: 1810854133016928654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perfect blocks and wihr_6
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 477
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5098792bffdd4f940800000000000000
+      internalID: 5329128349368813829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perfect blocks and wihr_7
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 478
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38888248e891489e0800000000000000
+      internalID: -1620141866053236605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perfect blocks and wihr_8
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 478
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cae5544c187993b30800000000000000
+      internalID: 4267608705509711532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perfect blocks and wihr_9
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 478
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41a7cda05286fad60800000000000000
+      internalID: 7903650379363809812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perfect blocks and wihr_10
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 478
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7dae5753ca7e7b20800000000000000
+      internalID: 3134077370099477886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perfect blocks and wihr_11
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 478
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d660b80ba3e8ce50800000000000000
+      internalID: 6829959158632048339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perfect blocks and wihr_12
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 478
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e949900a6f2cae6d0800000000000000
+      internalID: -2960339440539954018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perfect blocks and wihr_13
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 478
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c7ce936a2d601110800000000000000
+      internalID: 1229602727099549639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perfect blocks and wihr_14
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 475
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98403f13e18e48370800000000000000
+      internalID: 8324033227672192137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perfect blocks and wihr_15
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 478
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b948e252e9ee2cb0800000000000000
+      internalID: -4886711387387573836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perfect blocks and wihr_16
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 477
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8efccaf2f749d4580800000000000000
+      internalID: -8841247219476803608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perfect blocks and wihr_17
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 478
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e16c391b3369f670800000000000000
+      internalID: 8572992471154057697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perfect blocks and wihr_18
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 478
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2ad45e2bfe42dbd0800000000000000
+      internalID: -2606934393573025236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perfect blocks and wihr_19
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 478
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b28bce0983501790800000000000000
+      internalID: -7561451926231219535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perfect blocks and wihr_29
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 267
+        width: 226
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a04b00f3b13783ea0800000000000000
+      internalID: -5892833551555972086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perfect blocks and wihr_31
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 344
+        width: 144
+        height: 138
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c65d4c582440835f0800000000000000
+      internalID: -776866251962788500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perfect blocks and wihr_42
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 229
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d517c747e756be790800000000000000
+      internalID: -7499789160660831907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perfect blocks and wihr_43
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 229
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1de7e85ef6dd4db0800000000000000
+      internalID: -4805948839432819427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perfect blocks and wihr_44
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 229
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27a7344a42d764a50800000000000000
+      internalID: 6505024308111440498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perfect blocks and wihr_45
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 217
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd0fe5297a258e130800000000000000
+      internalID: 3596215182124052700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perfect blocks and wihr_46
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 228
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ec1613589b3d8280800000000000000
+      internalID: -9039503351647691544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perfect blocks and wihr_47
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 229
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6169ea3b61170bc0800000000000000
+      internalID: -3817063006925659796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perfect blocks and wihr_48
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 229
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76294bcba7bc2ed00800000000000000
+      internalID: 1000585795242070631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perfect blocks and wihr_49
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 229
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc8b6d0c37ae00c10800000000000000
+      internalID: 2017870415939418316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perfect blocks and wihr_50
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 229
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ca4004475e4af2f0800000000000000
+      internalID: -938351435643335994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perfect blocks and wihr_51
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 229
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f835ec5a0ebd8210800000000000000
+      internalID: 1336933616116381941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perfect blocks and wihr_52
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 229
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44305155d11e480e0800000000000000
+      internalID: -2268440796190145724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perfect blocks and wihr_53
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 229
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23a69c8cfdf78b120800000000000000
+      internalID: 2429832598089460274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perfect blocks and wihr_54
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 217
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a98178f87aa5ac9d0800000000000000
+      internalID: -2753288546469603174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perfect blocks and wihr_55
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 229
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfa840d9b643b4390800000000000000
+      internalID: -7833109490080380164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perfect blocks and wihr_56
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 229
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec41995f9c1cb4b20800000000000000
+      internalID: 3119800240037237966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perfect blocks and wihr_57
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 229
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d156101a416de3770800000000000000
+      internalID: 8592540523158398237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perfect blocks and wihr_58
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 181
+        width: 143
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae7c084dc502d9140800000000000000
+      internalID: 4727970766883178474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perfect blocks and wihr_59
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 217
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4643c4d77ba31c760800000000000000
+      internalID: 7476321416167306340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perfect blocks and wihr_60
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 214
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6f61d82272f704e0800000000000000
+      internalID: -2015375736099999894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perfect blocks and wihr_61
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 217
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf5ebde038ec91fd0800000000000000
+      internalID: -2370636666548525572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perfect blocks and wihr_62
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 217
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 737003833ac7a0d00800000000000000
+      internalID: 939700512724354871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perfect blocks and wihr_63
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 215
+        width: 17
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e66b0666b718278e0800000000000000
+      internalID: -1697151742566680978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perfect blocks and wihr_64
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 217
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3d90f301029564e0800000000000000
+      internalID: -1989023127355482817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perfect blocks and wihr_65
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 25
+        width: 226
+        height: 186
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ede1b74d7d1c6b50800000000000000
+      internalID: 6587672778847153636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perfect blocks and wihr_76
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 11
+        width: 143
+        height: 142
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a05efcbdb1ac2b8c0800000000000000
+      internalID: -3984900499268705014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perfect blocks and wihr_81
+      rect:
+        serializedVersion: 2
+        x: 445
+        y: 53
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57d0d2fd36fef3640800000000000000
+      internalID: 5062027718412799349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: perfect blocks and wihr_82
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 41
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10cc6062ed6dcf4d0800000000000000
+      internalID: -3099366193928680447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 0245168fb9eb5e343b4705114e9992ba
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      perfect blocks and wihr_0: 6537698683769691145
+      perfect blocks and wihr_1: -1491972193732653941
+      perfect blocks and wihr_10: 3134077370099477886
+      perfect blocks and wihr_11: 6829959158632048339
+      perfect blocks and wihr_12: -2960339440539954018
+      perfect blocks and wihr_13: 1229602727099549639
+      perfect blocks and wihr_14: 8324033227672192137
+      perfect blocks and wihr_15: -4886711387387573836
+      perfect blocks and wihr_16: -8841247219476803608
+      perfect blocks and wihr_17: 8572992471154057697
+      perfect blocks and wihr_18: -2606934393573025236
+      perfect blocks and wihr_19: -7561451926231219535
+      perfect blocks and wihr_2: 4782600607957665637
+      perfect blocks and wihr_20: -32745172675567109
+      perfect blocks and wihr_21: 351348546239789695
+      perfect blocks and wihr_22: -6683521601295876989
+      perfect blocks and wihr_23: 3889158630517673402
+      perfect blocks and wihr_24: -8909788871373862413
+      perfect blocks and wihr_25: -4051378602110545425
+      perfect blocks and wihr_26: 3483204320125681863
+      perfect blocks and wihr_27: -1406438251346638392
+      perfect blocks and wihr_28: 1326829709465580432
+      perfect blocks and wihr_29: -5892833551555972086
+      perfect blocks and wihr_3: -1073987479426298896
+      perfect blocks and wihr_30: 8054712021803412913
+      perfect blocks and wihr_31: -776866251962788500
+      perfect blocks and wihr_32: -4654628256676852397
+      perfect blocks and wihr_33: 4090453716387438248
+      perfect blocks and wihr_34: 6588032527639837931
+      perfect blocks and wihr_35: -7757736984126934504
+      perfect blocks and wihr_36: -6850383003040849822
+      perfect blocks and wihr_37: -3868099026717390651
+      perfect blocks and wihr_38: 5672590362655567029
+      perfect blocks and wihr_39: -7993679463109660022
+      perfect blocks and wihr_4: -1938717085339981467
+      perfect blocks and wihr_40: -3966018180979495161
+      perfect blocks and wihr_41: 5031533731152456888
+      perfect blocks and wihr_42: -7499789160660831907
+      perfect blocks and wihr_43: -4805948839432819427
+      perfect blocks and wihr_44: 6505024308111440498
+      perfect blocks and wihr_45: 3596215182124052700
+      perfect blocks and wihr_46: -9039503351647691544
+      perfect blocks and wihr_47: -3817063006925659796
+      perfect blocks and wihr_48: 1000585795242070631
+      perfect blocks and wihr_49: 2017870415939418316
+      perfect blocks and wihr_5: 1810854133016928654
+      perfect blocks and wihr_50: -938351435643335994
+      perfect blocks and wihr_51: 1336933616116381941
+      perfect blocks and wihr_52: -2268440796190145724
+      perfect blocks and wihr_53: 2429832598089460274
+      perfect blocks and wihr_54: -2753288546469603174
+      perfect blocks and wihr_55: -7833109490080380164
+      perfect blocks and wihr_56: 3119800240037237966
+      perfect blocks and wihr_57: 8592540523158398237
+      perfect blocks and wihr_58: 4727970766883178474
+      perfect blocks and wihr_59: 7476321416167306340
+      perfect blocks and wihr_6: 5329128349368813829
+      perfect blocks and wihr_60: -2015375736099999894
+      perfect blocks and wihr_61: -2370636666548525572
+      perfect blocks and wihr_62: 939700512724354871
+      perfect blocks and wihr_63: -1697151742566680978
+      perfect blocks and wihr_64: -1989023127355482817
+      perfect blocks and wihr_65: 6587672778847153636
+      perfect blocks and wihr_66: -989985265590977308
+      perfect blocks and wihr_67: 5515617169741459779
+      perfect blocks and wihr_68: 4530319758271906746
+      perfect blocks and wihr_69: 7464881987088301395
+      perfect blocks and wihr_7: -1620141866053236605
+      perfect blocks and wihr_70: -8438766499850829189
+      perfect blocks and wihr_71: -2712927767347428355
+      perfect blocks and wihr_72: -4811415494941146344
+      perfect blocks and wihr_73: 6919743468230451584
+      perfect blocks and wihr_74: 1103295395066017327
+      perfect blocks and wihr_75: -969678191147189118
+      perfect blocks and wihr_76: -3984900499268705014
+      perfect blocks and wihr_77: 6550036990779560665
+      perfect blocks and wihr_78: 3095472063623898665
+      perfect blocks and wihr_79: -1062538440561575618
+      perfect blocks and wihr_8: 4267608705509711532
+      perfect blocks and wihr_80: 3222732367644873278
+      perfect blocks and wihr_81: 5062027718412799349
+      perfect blocks and wihr_82: -3099366193928680447
+      perfect blocks and wihr_9: 7903650379363809812
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

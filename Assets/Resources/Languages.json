@@ -1,0 +1,14 @@
+{
+  "en": {
+    "play_button": "Play",
+    "settings_button": "Settings",
+    "exit_button": "Exit",
+    "welcome_text": "Welcome to the Game!"
+  },
+  "ru": {
+    "play_button": "Играть",
+    "settings_button": "Настройки",
+    "exit_button": "Выйти",
+    "welcome_text": "Добро пожаловать в игру!"
+  }
+}

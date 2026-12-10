@@ -1,0 +1,33 @@
+﻿{
+    "source": "РЫЦАРЬ",
+    "scene": "1 - A(Lobby)",
+    "componentType": "DialogueSystem",
+    "dialogueLines": [
+        {
+            "text": "НЕА.",
+            "useVoice": false,
+            "voiceClipPath": "",
+            "useCustomTextSettings": false,
+            "textSpeed": 0.029999999329447748,
+            "commaPause": 0.10000000149011612,
+            "dotPause": 0.30000001192092898,
+            "emotionPath": "Assets/Texture/Untitled 12-25-2025 04-45-49.png",
+            "translations": [],
+            "choices": [],
+            "useEvent": false
+        },
+        {
+            "text": "ТЕБЕ СЮДА НЕЛЬЗЯ.",
+            "useVoice": false,
+            "voiceClipPath": "",
+            "useCustomTextSettings": false,
+            "textSpeed": 0.029999999329447748,
+            "commaPause": 0.10000000149011612,
+            "dotPause": 0.30000001192092898,
+            "emotionPath": "Assets/Texture/Untitled 12-25-2025 04-45-49.png",
+            "translations": [],
+            "choices": [],
+            "useEvent": false
+        }
+    ]
+}

@@ -1,0 +1,61 @@
+﻿{
+    "source": "Square/block/ДИАЛОГ",
+    "scene": "1 - A(Lobby)",
+    "componentType": "DialogueSystem",
+    "dialogueLines": [
+        {
+            "text": "Я хочу, конечно, побыстрее уйти отсюда...",
+            "useVoice": false,
+            "voiceClipPath": "",
+            "useCustomTextSettings": false,
+            "textSpeed": 0.029999999329447748,
+            "commaPause": 0.10000000149011612,
+            "dotPause": 0.30000001192092898,
+            "emotionPath": "Assets/Texture/Без названия127_20250524214433.png",
+            "translations": [
+                {
+                    "languageCode": "English",
+                    "text": "I'd like to get out of here as quickly as possible, of course..."
+                }
+            ],
+            "choices": [],
+            "useEvent": false
+        },
+        {
+            "text": "Но просто идти за барьер - опасно. ",
+            "useVoice": false,
+            "voiceClipPath": "",
+            "useCustomTextSettings": false,
+            "textSpeed": 0.029999999329447748,
+            "commaPause": 0.10000000149011612,
+            "dotPause": 0.30000001192092898,
+            "emotionPath": "Assets/Texture/Без названия126_20250524210817.png",
+            "translations": [
+                {
+                    "languageCode": "English",
+                    "text": "But just going beyond the barrier is dangerous."
+                }
+            ],
+            "choices": [],
+            "useEvent": false
+        },
+        {
+            "text": "ЧТО Я БУДУ ДЕЛАТЬ, ОКАЖИСЬ ВРАГ НА ПУТИ?",
+            "useVoice": false,
+            "voiceClipPath": "",
+            "useCustomTextSettings": false,
+            "textSpeed": 0.029999999329447748,
+            "commaPause": 0.10000000149011612,
+            "dotPause": 0.30000001192092898,
+            "emotionPath": "Assets/Texture/Без названия127_20250524211201.png",
+            "translations": [
+                {
+                    "languageCode": "English",
+                    "text": "WHAT AM I GOING TO DO IF AN ENEMY SHOWS UP ALONG THE WAY?"
+                }
+            ],
+            "choices": [],
+            "useEvent": false
+        }
+    ]
+}

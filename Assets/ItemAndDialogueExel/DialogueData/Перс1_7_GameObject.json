@@ -1,0 +1,79 @@
+﻿{
+    "source": "Перс1_7/GameObject",
+    "scene": "1 - A(Lobby)",
+    "componentType": "DialogueSystem",
+    "dialogueLines": [
+        {
+            "text": "Буль-буль... П-п-п... ",
+            "useVoice": false,
+            "voiceClipPath": "",
+            "useCustomTextSettings": false,
+            "textSpeed": 0.05000000074505806,
+            "commaPause": 0.10000000149011612,
+            "dotPause": 0.30000001192092898,
+            "emotionPath": "Assets/Texture/Перс1 1.png",
+            "translations": [
+                {
+                    "languageCode": "English",
+                    "text": "Glug-glug... P-p-p..."
+                }
+            ],
+            "choices": [],
+            "useEvent": false
+        },
+        {
+            "text": "...7... А-а-а...",
+            "useVoice": false,
+            "voiceClipPath": "",
+            "useCustomTextSettings": false,
+            "textSpeed": 0.05000000074505806,
+            "commaPause": 0.10000000149011612,
+            "dotPause": 0.30000001192092898,
+            "emotionPath": "Assets/Texture/Перс1 1.png",
+            "translations": [
+                {
+                    "languageCode": "English",
+                    "text": "...7... А-а-а..."
+                }
+            ],
+            "choices": [],
+            "useEvent": false
+        },
+        {
+            "text": "М-мг... Г-х...",
+            "useVoice": false,
+            "voiceClipPath": "",
+            "useCustomTextSettings": false,
+            "textSpeed": 0.05000000074505806,
+            "commaPause": 0.10000000149011612,
+            "dotPause": 0.30000001192092898,
+            "emotionPath": "Assets/Texture/Перс1 1.png",
+            "translations": [
+                {
+                    "languageCode": "English",
+                    "text": "Mmph... G-guh..."
+                }
+            ],
+            "choices": [],
+            "useEvent": false
+        },
+        {
+            "text": "Чего? Ты что-то хочешь?",
+            "useVoice": false,
+            "voiceClipPath": "",
+            "useCustomTextSettings": false,
+            "textSpeed": 0.05000000074505806,
+            "commaPause": 0.10000000149011612,
+            "dotPause": 0.30000001192092898,
+            "emotionPath": "Assets/Texture/Без названия127_20250524211300.png",
+            "translations": [
+                {
+                    "languageCode": "English",
+                    "text": "What? Do you want something?"
+                }
+            ],
+            "choices": [],
+            "useEvent": false
+        }
+    ]
+}

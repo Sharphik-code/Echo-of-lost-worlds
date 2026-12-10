@@ -1,0 +1,73 @@
+﻿PrefabName;itemName;itemType;isStackable;maxStack;description;en_name;en_description;healthRestore;foodRestore;meleeDamage;meleeRange;meleeCooldown;meleeAnimationTrigger;bulletSpeed;rangedCooldown;rangedAnimationTrigger;isArmor;armorDefense;armorDescription;enableCritical;criticalChance;criticalDamageMultiplier;criticalDamageAdditive;enableOnHitEffects;onHitHealthRestore;onHitFoodRestore;applyPoisonOnHit;poisonDamagePerSecond;poisonDuration;applyColdOnHit;coldDuration;enableArmorOnHitEffects;armorOnHitHealthRestore;armorOnHitFoodRestore;armorApplyPoisonOnHit;armorPoisonDamage;armorPoisonDuration;armorApplyColdOnHit;armorColdDuration;applyEffects;regenerationHealPerSecond;regenerationDuration;strengthBonus;strengthDuration;speedMultiplier;speedDuration;damageMultiplier;damageDuration;bulletPrefabPath
+Sword 1;Улучшенный меч;0;False;1;"Меч. Выглядит опрятно... И опасно.
+Ур.: 11";;;0;0;11;1,2;0,4;Attack;15;0,5;RangedAttack;False;0;;False;0;2;0;False;0;0;False;0;0;False;0;False;0;0;False;0;0;False;0;False;5;10;5;30;1,3;20;1,2;15;Assets/PrefabWearpun/Bullet.prefab
+Автолук(тест);Автолук+;1;False;1;;;;0;0;5;1,2;0,4;Attack;10;0,5;RangedAttack;False;0;;False;0;2;0;False;0;0;False;0;0;False;0;False;0;0;False;0;0;False;0;False;5;10;5;30;1,3;20;1,2;15;Assets/PrefabWearpun/SpeedBull.prefab
+Амулет жизни;Амулет жизни;4;False;1;"Руна на прочной нити. Восстанавливает здоровье при попадании в противиника...
+Защ.: 3";;;0;0;5;1,2;0,4;Attack;10;0,6;RangedAttack;True;3;;False;0;2;0;False;4;0;False;0;0;False;0;True;4;0;False;0;0;False;0;False;5;10;5;30;1,3;20;1,2;15;Assets/PrefabWearpun/Bullet.prefab
+Амулет насыщения;Амулет насыщения;4;False;1;"Руна на прочной нити. Восстанавливает голод при попадании в противиника...
+Защ.: 3";;;0;0;5;1,2;0,4;Attack;10;0,6;RangedAttack;True;3;;False;0;2;0;False;0;1;False;0;0;False;0;True;0;1;False;0;0;False;0;False;5;10;5;30;1,3;20;1,2;15;Assets/PrefabWearpun/Bullet.prefab
+БРОНЯ ТЕСТ;БРОНЯ;4;False;1;"Тест. Броня. ОТКУДА ОНА У ВАС?
+Защ.: 25";;;0;0;5;1,2;0,4;Attack;10;0,6;RangedAttack;True;25;;False;0;2;0;False;0;0;False;0;0;False;0;False;0;0;False;0;0;False;0;False;5;10;5;30;1,3;20;1,2;15;Assets/PrefabWearpun/Bullet.prefab
+Броня Железная;Железная броня;4;False;1;"Броня из железа. Средняя. Потрепанная.
+Защ.: 10";;;0;0;5;1,2;0,4;Attack;10;0,6;RangedAttack;True;10;;False;0;2;0;False;0;0;False;0;0;False;0;False;0;0;False;0;0;False;0;False;5;10;5;30;1,3;20;1,2;15;Assets/PrefabWearpun/Bullet.prefab
+Броня Кристальная;Кристальная броня;4;False;1;"Броня из кристаллов. Средняя. Потрепанная.
+Защ.: 12";;;0;0;5;1,2;0,4;Attack;10;0,6;RangedAttack;True;12;;False;0;2;0;False;0;0;False;0;0;False;0;False;0;0;False;0;0;False;0;False;5;10;5;30;1,3;20;1,2;15;Assets/PrefabWearpun/Bullet.prefab
+Быстрый лук;Быстрый лук;1;False;1;"Я СКОРОСТЬ!
+Ур.: 3 ";;;0;0;2;1,2;0,4;Attack;30;0,17;RangedAttack;False;0;;False;0;2;0;False;0;0;False;0;0;False;0;False;0;0;False;0;0;False;0;False;5;10;5;30;1,3;20;1,2;15;Assets/PrefabWearpun/SpeedBull.prefab
+Гримуар;Гримуар;3;False;1;Ощушается мощь. Обладает магической силой.  ;;;0;0;5;1,2;0,4;Attack;10;0,6;RangedAttack;False;0;;False;0;2;0;False;0;0;False;0;0;False;0;False;0;0;False;0;0;False;0;False;5;10;5;30;1,3;20;1,2;15;Assets/PrefabWearpun/Bullet.prefab
+Громобой;Громобой;1;False;1;;;;0;0;5;1,2;0,4;Attack;10;0,6;RangedAttack;False;0;;False;0;2;0;False;0;0;False;0;0;False;0;False;0;0;False;0;0;False;0;False;5;10;5;30;1,3;20;1,2;15;Assets/PrefabWearpun/Bullet.prefab
+Золотая крошка;Золотая крошка;3;False;1;Просто порошок из золота. ;;;0;0;5;1,2;0,4;Attack;10;0,6;RangedAttack;False;0;;False;0;2;0;False;0;0;False;0;0;False;0;False;0;0;False;0;0;False;0;False;5;10;5;30;1,3;20;1,2;15;Assets/PrefabWearpun/Bullet.prefab
+Иссякший посох;Иссякший посох;0;False;1;"Иссякший посох. Явно сломан или потерял силы. Может быть полезным.
+Ур.:12 ";;;0;0;12;1,2;0,4;Attack;15;0,5;RangedAttack;False;0;;False;0;2;0;False;0;0;False;0;0;False;0;False;0;0;False;0;0;False;0;False;5;10;5;30;1,3;20;1,2;15;Assets/PrefabWearpun/Bullet.prefab
+Карта;Карта;3;False;1;Карта Пещер. ;;;0;0;5;1,2;0,4;Attack;10;0,6;RangedAttack;False;0;;False;0;2;0;False;0;0;False;0;0;False;0;False;0;0;False;0;0;False;0;False;5;10;5;30;1,3;20;1,2;15;Assets/PrefabWearpun/Bullet.prefab
+Ключ-монета;Монета;3;False;1;Необычная монета. Выглядит ненужной вне Пустыни. ;;;40;0;5;1,2;0,4;Attack;10;0,6;RangedAttack;False;0;;False;0;2;0;False;0;0;False;0;0;False;0;False;0;0;False;0;0;False;0;False;5;10;5;30;1,3;20;1,2;15;Assets/PrefabWearpun/Bullet.prefab
+Ключ-ошибка;Ключ - ошибка;3;False;1;Обычный ключ. Выглядит бесполезно. ;;;0;0;5;1,2;0,4;Attack;10;0,6;RangedAttack;False;0;;False;0;2;0;False;0;0;False;0;0;False;0;False;0;0;False;0;0;False;0;False;5;10;5;30;1,3;20;1,2;15;Assets/PrefabWearpun/Bullet.prefab
+Кости;Кость;3;False;1;Кость. Бесполезна. ;;;0;0;5;1,2;0,4;Attack;10;0,6;RangedAttack;False;0;;False;0;2;0;False;0;0;False;0;0;False;0;False;0;0;False;0;0;False;0;False;5;10;5;30;1,3;20;1,2;15;Assets/PrefabWearpun/Bullet.prefab
+Костная броня;Костная броня;4;False;1;"Фу... Оно воняет. Не носи долго!
+Защ.: 5";;;0;0;5;1,2;0,4;Attack;10;0,6;RangedAttack;True;5;;False;0;2;0;False;0;0;False;0;0;False;0;False;0;0;False;0;0;False;0;False;5;10;5;30;1,3;20;1,2;15;Assets/PrefabWearpun/Bullet.prefab
+Костный меч;Костный меч;0;False;1;"Меч из костей. Есть критический удар.
+Ур.: 11 Крит.: +4 ";;;0;0;11;1,2;0,4;Attack;15;0,5;RangedAttack;False;0;;True;10;1;4;False;0;1;False;0;0;False;0;False;0;0;False;0;0;False;0;False;5;10;5;30;1,3;20;1,2;15;Assets/PrefabWearpun/Bullet.prefab
+Ледяное копье;Ледяное копье;0;False;1;"Лед? Стекло? Неважно. Главное, что сильно бьёт!
+Ур.: 14";;;0;0;14;1,2;0,4;Attack;15;0,5;RangedAttack;False;0;;False;0;2;0;False;0;0;False;0;0;False;0;False;0;0;False;0;0;False;0;False;5;10;5;30;1,3;20;1,2;15;Assets/PrefabWearpun/Bullet.prefab
+Лук вихрей;Вихрь;1;False;1;"Мощное оружие, но медленное, чувствуется холод.
+Ур.: 9";;;0;0;10;1,2;0,4;Attack;6;1;RangedAttack;False;0;;False;0;2;0;False;0;0;False;0;0;False;0;False;0;0;False;0;0;False;0;False;5;10;5;30;1,3;20;1,2;15;Assets/PrefabWearpun/WihrBullet.prefab
+Лук;Лук;1;False;1;"Обычный лук. Выглядит опрятно.
+Ур.: 5";;;0;0;5;1,2;0,4;Attack;10;0,6;RangedAttack;False;0;;False;0;2;0;False;0;0;False;0;0;False;0;False;0;0;False;0;0;False;0;False;5;10;5;30;1,3;20;1,2;15;Assets/PrefabWearpun/Bullet.prefab
+Льдинка;Льдинка?;3;False;1;Очень прозрачная. Слишком. Прозрачная...;;;0;0;5;1,2;0,4;Attack;10;0,6;RangedAttack;False;0;;False;0;2;0;False;0;0;False;0;0;False;0;False;0;0;False;0;0;False;0;False;5;10;5;30;1,3;20;1,2;15;Assets/PrefabWearpun/Bullet.prefab
+МОЩЬ СКЕЛЕТОВ;МОЩЬ СКЕЛЕТОВ;4;False;1;"МОЩЬ. ЗАЩИТА.
+Защ.: 25";;;0;0;5;1,2;0,4;Attack;10;0,6;RangedAttack;True;25;;False;0;2;0;False;0;0;False;0;0;False;0;False;0;0;False;0;0;False;0;False;5;10;5;30;1,3;20;1,2;15;Assets/PrefabWearpun/Bullet.prefab
+Меч океанов;Меч океанов;0;False;1;"Меч из глубин вод...
+Ур.: 13";;;0;0;13;1,2;0,5;Attack;15;0,5;RangedAttack;False;0;;False;0;2;0;False;0;0;False;0;0;False;0;False;0;0;False;0;0;False;0;False;5;10;5;30;1,3;20;1,2;15;Assets/PrefabWearpun/Bullet.prefab
+Меч;Меч;0;False;1;"Обычный меч. Выглядит опрятно... И опасно.
+Ур.: 10";;;0;0;10;1,2;0,4;Attack;15;0,5;RangedAttack;False;0;;False;0;2;0;False;0;0;False;0;0;False;0;False;0;0;False;0;0;False;0;False;5;10;5;30;1,3;20;1,2;15;Assets/PrefabWearpun/Bullet.prefab
+Мощь технологий;Мощь технологий;4;False;1;"МОЩЬ. СИЛА. ЗАЧЕМ ВАМ ТАКАЯ БРОНЯ? 
+Защ.: 25";;;0;0;5;1,2;0,4;Attack;10;0,6;RangedAttack;True;25;;False;0;2;0;False;0;0;False;0;0;False;0;False;0;0;False;0;0;False;0;False;5;10;5;30;1,3;20;1,2;15;Assets/PrefabWearpun/Bullet.prefab
+Нить;Нить;3;False;1;Длинная белая нить. Способна скреплять объекты. ;;;0;0;5;1,2;0,4;Attack;10;0,6;RangedAttack;False;0;;False;0;2;0;False;0;0;False;0;0;False;0;False;0;0;False;0;0;False;0;False;5;10;5;30;1,3;20;1,2;15;Assets/PrefabWearpun/Bullet.prefab
+Обработанная палка;Обработанная палка;3;False;1;Палка. Откуда она?;;;0;0;5;1,2;0,4;Attack;10;0,6;RangedAttack;False;0;;False;0;2;0;False;0;0;False;0;0;False;0;False;0;0;False;0;0;False;0;False;5;10;5;30;1,3;20;1,2;15;Assets/PrefabWearpun/Bullet.prefab
+Печенька;Печенье;2;False;1;"Печенька... Выглядят вкусно)
+Еда: 5";;;0;5;5;1,2;0,4;Attack;10;0,6;RangedAttack;False;0;;False;0;2;0;False;0;0;False;0;0;False;0;False;0;0;False;0;0;False;0;False;5;10;5;30;1,3;20;1,2;15;Assets/PrefabWearpun/Bullet.prefab
+Позолоченная нить;Золотая нить;3;False;1;Позолоченная нить. Значительно прочнее чем обычная.;;;0;0;5;1,2;0,4;Attack;10;0,6;RangedAttack;False;0;;False;0;2;0;False;0;0;False;0;0;False;0;False;0;0;False;0;0;False;0;False;5;10;5;30;1,3;20;1,2;15;Assets/PrefabWearpun/Bullet.prefab
+Посох;Посох;0;False;1;"Древняя штучка. Может быть полезным.
+Ур.:14 ПКМ - заклинание";;;0;0;14;1,2;0,4;Attack;15;0,5;RangedAttack;False;0;;False;0;2;0;False;0;0;False;0;0;False;0;False;0;0;False;0;0;False;0;False;5;10;5;30;1,3;20;1,2;15;Assets/PrefabWearpun/Bullet.prefab
+Пустынный ключ v2;Ключ Пустыня;3;False;1;Ключ. Выглядит ненужным вне Пустыни.;;;0;0;5;1,2;0,4;Attack;10;0,6;RangedAttack;False;0;;False;0;2;0;False;0;0;False;0;0;False;0;False;0;0;False;0;0;False;0;False;5;10;5;30;1,3;20;1,2;15;Assets/PrefabWearpun/Bullet.prefab
+Пустынный ключ;Ключ Пустыня;3;False;1;Ключ. Выглядит ненужным вне Пустыни. ;;;0;0;5;1,2;0,4;Attack;10;0,6;RangedAttack;False;0;;False;0;2;0;False;0;0;False;0;0;False;0;False;0;0;False;0;0;False;0;False;5;10;5;30;1,3;20;1,2;15;Assets/PrefabWearpun/Bullet.prefab
+Руна Здоровья;Руна жизни;2;False;1;Этот могущественный камень обладает некой силой... Способен восстановить здоровье. ;;;20;0;5;1,2;0,4;Attack;10;0,6;RangedAttack;False;0;;False;0;2;0;False;0;0;False;0;0;False;0;False;0;0;False;0;0;False;0;True;5;20;0;0;0;0;0;0;Assets/PrefabWearpun/Bullet.prefab
+Руна Насыщения;Руна насыщения;2;False;1;Этот могущественный камень обладает некой силой... Способен восстановить голод. ;;;5;10;5;1,2;0,4;Attack;10;0,6;RangedAttack;False;0;;False;0;2;0;False;0;0;False;0;0;False;0;False;0;0;False;0;0;False;0;False;5;10;0;0;0;0;1,2;15;Assets/PrefabWearpun/Bullet.prefab
+Руна Силы;Руна силы;2;False;1;Этот могущественный камень обладает некой силой... Способен увеличить силу. ;;;40;0;5;1,2;0,4;Attack;10;0,6;RangedAttack;False;0;;False;0;2;0;False;0;0;False;0;0;False;0;False;0;0;False;0;0;False;0;True;0;0;2;15;0;0;0;0;Assets/PrefabWearpun/Bullet.prefab
+Руна Скорости;Руна скорости;2;False;1;Этот могущественный камень обладает некой силой... Способен увеличить скорость. ;;;0;0;5;1,2;0,4;Attack;10;0,6;RangedAttack;False;0;;False;0;2;0;False;0;0;False;0;0;False;0;False;0;0;False;0;0;False;0;True;0;0;0;0;1,4;30;0;0;Assets/PrefabWearpun/Bullet.prefab
+Скверна;Скверна;2;False;1;Этот могущественный камень обладает некой силой... Осколок большего. ;;;0;0;5;1,2;0,4;Attack;10;0,6;RangedAttack;False;0;;False;0;2;0;False;0;0;False;0;0;False;0;False;0;0;False;0;0;False;0;False;0;0;0;0;1;20;0;0;Assets/PrefabWearpun/Bullet.prefab
+Стейк;Стейк;2;False;1;"Выглядит вкусно!
+Еда: 10";;;0;10;5;1,2;0,4;Attack;10;0,6;RangedAttack;False;0;;False;0;2;0;False;0;0;False;0;0;False;0;False;0;0;False;0;0;False;0;False;5;10;5;30;1,3;20;1,2;15;Assets/PrefabWearpun/Bullet.prefab
+Улучшенный лук;Лук+;1;False;1;"Лук. Выглядит сильно.
+Ур.: 6";;;0;0;5;1,2;0,5;Attack;10;0,4;RangedAttack;False;0;;False;0;2;0;False;0;0;False;0;0;False;0;False;0;0;False;0;0;False;0;False;5;10;5;30;1,3;20;1,2;15;Assets/PrefabWearpun/BulletUp.prefab
+Улучшенный меч;Меч+;0;False;1;Меч. Выглядит опрятно... И опасно. ;;;0;0;12;1,2;0,4;Attack;15;0,5;RangedAttack;False;0;;False;0;2;0;False;0;0;False;0;0;False;0;False;0;0;False;0;0;False;0;False;5;10;5;30;1,3;20;1,2;15;Assets/PrefabWearpun/Bullet.prefab
+Шарик;Шарик;3;False;1;Стримится ввысь!;;;0;0;5;1,2;0,4;Attack;10;0,6;RangedAttack;False;0;;False;0;2;0;False;0;0;False;0;0;False;0;False;0;0;False;0;0;False;0;False;5;10;5;30;1,3;20;1,2;15;Assets/PrefabWearpun/Bullet.prefab
+зелёный кристалл;Кристалл;3;False;1;Зелёный кристалл. Может быть ценным.;;;0;0;5;1,2;0,4;Attack;10;0,6;RangedAttack;False;0;;False;0;2;0;False;0;0;False;0;0;False;0;False;0;0;False;0;0;False;0;False;5;10;5;30;1,3;20;1,2;15;Assets/PrefabWearpun/Bullet.prefab
+ключ;Ключ;3;False;1;Ключ. Ничего особенного.;;;0;0;5;1,2;0,4;Attack;10;0,6;RangedAttack;False;0;;False;0;2;0;False;0;0;False;0;0;False;0;False;0;0;False;0;0;False;0;False;5;10;5;30;1,3;20;1,2;15;Assets/PrefabWearpun/Bullet.prefab
+компас;Компас;3;False;1;Укажет верный путь.;;;0;0;5;1,2;0,4;Attack;10;0,6;RangedAttack;False;0;;False;0;2;0;False;0;0;False;0;0;False;0;False;0;0;False;0;0;False;0;False;5;10;5;30;1,3;20;1,2;15;Assets/PrefabWearpun/Bullet.prefab
+лепесток;Лепесток;3;False;1;;;;0;0;5;1,2;0,4;Attack;10;0,6;RangedAttack;False;0;;False;0;2;0;False;0;0;False;0;0;False;0;False;0;0;False;0;0;False;0;False;5;10;5;30;1,3;20;1,2;15;Assets/PrefabWearpun/Bullet.prefab
+сломанная МОЩЬ ТЕХНОЛОГИЙ;МОЩЬ ТЕХНОЛОГИЙ;4;False;1;"МОЩЬ. ЗАЩИТА.
+Защ.: 25";;;0;0;5;1,2;0,4;Attack;10;0,6;RangedAttack;True;25;;False;0;2;0;False;0;0;False;0;0;False;0;False;0;0;False;0;0;False;0;False;5;10;5;30;1,3;20;1,2;15;Assets/PrefabWearpun/Bullet.prefab
+часть ключа 2;Часть ключа;3;False;1;Часть ключа. Ничего особенного.;;;0;0;5;1,2;0,4;Attack;10;0,6;RangedAttack;False;0;;False;0;2;0;False;0;0;False;0;0;False;0;False;0;0;False;0;0;False;0;False;5;10;5;30;1,3;20;1,2;15;Assets/PrefabWearpun/Bullet.prefab
+часть ключа;Часть ключа;3;False;1;Часть ключа. Ничего особенного.;;;0;0;5;1,2;0,4;Attack;10;0,6;RangedAttack;False;0;;False;0;2;0;False;0;0;False;0;0;False;0;False;0;0;False;0;0;False;0;False;5;10;5;30;1,3;20;1,2;15;Assets/PrefabWearpun/Bullet.prefab
+шестерня;Шестерёнка;3;False;1;Обычная шестерня. Ничего необычного. ;;;0;0;5;1,2;0,4;Attack;10;0,6;RangedAttack;False;0;;False;0;2;0;False;0;0;False;0;0;False;0;False;0;0;False;0;0;False;0;False;5;10;5;30;1,3;20;1,2;15;Assets/PrefabWearpun/Bullet.prefab

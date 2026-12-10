@@ -1,0 +1,338 @@
+﻿{
+    "source": "ДИАЛОГ КУЛЬТИСТЫ",
+    "scene": "1 - A(Lobby)",
+    "componentType": "DialogueSystem",
+    "dialogueLines": [
+        {
+            "text": "Что вам нужно?!",
+            "useVoice": false,
+            "voiceClipPath": "",
+            "useCustomTextSettings": false,
+            "textSpeed": 0.05000000074505806,
+            "commaPause": 0.10000000149011612,
+            "dotPause": 0.30000001192092898,
+            "emotionPath": "Assets/Texture/Гильдист.png",
+            "translations": [
+                {
+                    "languageCode": "English",
+                    "text": "What do you want?!"
+                }
+            ],
+            "choices": [
+                {
+                    "choiceText": "Вы принимаете в культ?",
+                    "translations": [
+                        {
+                            "languageCode": "English",
+                            "text": "Do you accept people into the cult?"
+                        }
+                    ],
+                    "responseLines": []
+                }
+            ],
+            "useEvent": false
+        },
+        {
+            "text": "Вы хотите вступить в культ? Ты вообще кто? Я тебя раньше здесь не видел. С чего наш культ должен тебе доверять. ",
+            "useVoice": false,
+            "voiceClipPath": "",
+            "useCustomTextSettings": false,
+            "textSpeed": 0.05000000074505806,
+            "commaPause": 0.10000000149011612,
+            "dotPause": 0.30000001192092898,
+            "emotionPath": "Assets/Texture/Гильдист.png",
+            "translations": [
+                {
+                    "languageCode": "English",
+                    "text": "You want to join the cult? Who even are you? I haven't seen you around here before. Why should our cult trust you."
+                }
+            ],
+            "choices": [],
+            "useEvent": false
+        },
+        {
+            "text": "Я попал сюда через какой-то разлом-",
+            "useVoice": false,
+            "voiceClipPath": "",
+            "useCustomTextSettings": false,
+            "textSpeed": 0.05000000074505806,
+            "commaPause": 0.10000000149011612,
+            "dotPause": 0.30000001192092898,
+            "emotionPath": "Assets/Texture/Без названия126_20250524210817.png",
+            "translations": [
+                {
+                    "languageCode": "English",
+                    "text": "I got here through some kind of rift—"
+                }
+            ],
+            "choices": [],
+            "useEvent": false
+        },
+        {
+            "text": "Через разлом? Это меняет дело.",
+            "useVoice": false,
+            "voiceClipPath": "",
+            "useCustomTextSettings": false,
+            "textSpeed": 0.05000000074505806,
+            "commaPause": 0.10000000149011612,
+            "dotPause": 0.30000001192092898,
+            "emotionPath": "Assets/Texture/Гильдист.png",
+            "translations": [
+                {
+                    "languageCode": "English",
+                    "text": "Through a rift? That changes things."
+                }
+            ],
+            "choices": [],
+            "useEvent": false
+        },
+        {
+            "text": "Хор Последнего Часа ждёт. Но пока тебе нужно заслужить наше доверие. Надо наладить поставки с торговцем на  юге. Припугни его хорошенько, а то эта свинья совсем от рук отбилась.",
+            "useVoice": false,
+            "voiceClipPath": "",
+            "useCustomTextSettings": false,
+            "textSpeed": 0.05000000074505806,
+            "commaPause": 0.10000000149011612,
+            "dotPause": 0.30000001192092898,
+            "emotionPath": "Assets/Texture/Гильдист.png",
+            "translations": [
+                {
+                    "languageCode": "English",
+                    "text": "The Choir of the Final Hour awaits. But first, you need to earn our trust. You must arrange supply lines with the trader to the south. Give him a good scare—that swine has gotten completely out of hand."
+                }
+            ],
+            "choices": [
+                {
+                    "choiceText": "Ладно.......",
+                    "translations": [],
+                    "responseLines": []
+                },
+                {
+                    "choiceText": "А зачем припугивать то?",
+                    "translations": [],
+                    "responseLines": [
+                        {
+                            "text": "Не хочешь - не делай.",
+                            "useVoice": false,
+                            "voiceClipPath": "",
+                            "useCustomTextSettings": false,
+                            "textSpeed": 0.0,
+                            "commaPause": 0.0,
+                            "dotPause": 0.0,
+                            "emotionPath": "Assets/Texture/Гильдист.png",
+                            "translations": [],
+                            "choices": [],
+                            "useEvent": false
+                        }
+                    ]
+                }
+            ],
+            "useEvent": false
+        },
+        {
+            "text": "А чуть не забыл... Ты же не вступал в другой культ? Хотя бредовый вопрос. Кто бы тебя принял? Назови свое имя!",
+            "useVoice": false,
+            "voiceClipPath": "",
+            "useCustomTextSettings": false,
+            "textSpeed": 0.05000000074505806,
+            "commaPause": 0.10000000149011612,
+            "dotPause": 0.30000001192092898,
+            "emotionPath": "Assets/Texture/Гильдист.png",
+            "translations": [
+                {
+                    "languageCode": "English",
+                    "text": "Ah, I almost forgot... You haven't joined another cult, have you? Though it's a ridiculous question. Who would take you in? Give me your name!"
+                }
+            ],
+            "choices": [],
+            "useEvent": false
+        },
+        {
+            "text": "Лиам.",
+            "useVoice": false,
+            "voiceClipPath": "",
+            "useCustomTextSettings": false,
+            "textSpeed": 0.05000000074505806,
+            "commaPause": 0.10000000149011612,
+            "dotPause": 0.30000001192092898,
+            "emotionPath": "Assets/Texture/Без названия127_20250524211201.png",
+            "translations": [
+                {
+                    "languageCode": "English",
+                    "text": "Liam."
+                }
+            ],
+            "choices": [],
+            "useEvent": false
+        },
+        {
+            "text": "Какое некрасивое имя! ",
+            "useVoice": false,
+            "voiceClipPath": "",
+            "useCustomTextSettings": false,
+            "textSpeed": 0.05000000074505806,
+            "commaPause": 0.10000000149011612,
+            "dotPause": 0.30000001192092898,
+            "emotionPath": "Assets/Texture/Гильдист.png",
+            "translations": [
+                {
+                    "languageCode": "English",
+                    "text": "What an ugly name!"
+                }
+            ],
+            "choices": [
+                {
+                    "choiceText": "...",
+                    "translations": [
+                        {
+                            "languageCode": "English",
+                            "text": "..."
+                        }
+                    ],
+                    "responseLines": []
+                },
+                {
+                    "choiceText": "А у самого какое имя?",
+                    "translations": [
+                        {
+                            "languageCode": "English",
+                            "text": "And what's your name?"
+                        }
+                    ],
+                    "responseLines": [
+                        {
+                            "text": "Не твоё дело! Тебе эта информация не понадобится.",
+                            "useVoice": false,
+                            "voiceClipPath": "",
+                            "useCustomTextSettings": false,
+                            "textSpeed": 0.0,
+                            "commaPause": 0.0,
+                            "dotPause": 0.0,
+                            "emotionPath": "Assets/Texture/Гильдист.png",
+                            "translations": [
+                                {
+                                    "languageCode": "English",
+                                    "text": "None of your business! You won't be needing that information."
+                                }
+                            ],
+                            "choices": [
+                                {
+                                    "choiceText": "...",
+                                    "translations": [
+                                        {
+                                            "languageCode": "English",
+                                            "text": "..."
+                                        }
+                                    ],
+                                    "responseLines": []
+                                },
+                                {
+                                    "choiceText": "Видимо с именем не повезло...",
+                                    "translations": [
+                                        {
+                                            "languageCode": "English",
+                                            "text": "Seems like you got the short end of the stick with your name..."
+                                        }
+                                    ],
+                                    "responseLines": [
+                                        {
+                                            "text": "ЗАТКНИСЬ!",
+                                            "useVoice": false,
+                                            "voiceClipPath": "",
+                                            "useCustomTextSettings": false,
+                                            "textSpeed": 0.0,
+                                            "commaPause": 0.0,
+                                            "dotPause": 0.0,
+                                            "emotionPath": "Assets/Texture/Гильдист.png",
+                                            "translations": [
+                                                {
+                                                    "languageCode": "English",
+                                                    "text": "SHUT UP!"
+                                                }
+                                            ],
+                                            "choices": [],
+                                            "useEvent": false
+                                        }
+                                    ]
+                                }
+                            ],
+                            "useEvent": false
+                        }
+                    ]
+                }
+            ],
+            "useEvent": false
+        },
+        {
+            "text": "Хм-м... А разве за вступление в гильдию не дают Камень Скверны?",
+            "useVoice": false,
+            "voiceClipPath": "",
+            "useCustomTextSettings": false,
+            "textSpeed": 0.05000000074505806,
+            "commaPause": 0.10000000149011612,
+            "dotPause": 0.30000001192092898,
+            "emotionPath": "Assets/Texture/Без названия127_20250524211201.png",
+            "translations": [
+                {
+                    "languageCode": "English",
+                    "text": "Hmm... Don't you get a Corruption Stone for joining the guild?"
+                }
+            ],
+            "choices": [],
+            "useEvent": false
+        },
+        {
+            "text": "Получишь его после ответа главы.",
+            "useVoice": false,
+            "voiceClipPath": "",
+            "useCustomTextSettings": false,
+            "textSpeed": 0.05000000074505806,
+            "commaPause": 0.10000000149011612,
+            "dotPause": 0.30000001192092898,
+            "emotionPath": "Assets/Texture/Гильдист.png",
+            "translations": [
+                {
+                    "languageCode": "English",
+                    "text": "You'll get it after the leader's response."
+                }
+            ],
+            "choices": [
+                {
+                    "choiceText": "Могу ли я получить его сейчас? ",
+                    "translations": [
+                        {
+                            "languageCode": "English",
+                            "text": "Can I get it now?"
+                        }
+                    ],
+                    "responseLines": [
+                        {
+                            "text": "НЕТ.",
+                            "useVoice": false,
+                            "voiceClipPath": "",
+                            "useCustomTextSettings": false,
+                            "textSpeed": 0.0,
+                            "commaPause": 0.0,
+                            "dotPause": 0.0,
+                            "emotionPath": "Assets/Texture/Гильдист.png",
+                            "translations": [
+                                {
+                                    "languageCode": "English",
+                                    "text": "NO."
+                                }
+                            ],
+                            "choices": [],
+                            "useEvent": false
+                        }
+                    ]
+                },
+                {
+                    "choiceText": "...",
+                    "translations": [],
+                    "responseLines": []
+                }
+            ],
+            "useEvent": false
+        }
+    ]
+}

@@ -1,0 +1,199 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &415896762779953933
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 6b086e28ffbf434499158d18fe6f6d2f,
+        type: 3}
+      propertyPath: m_RootOrder
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 6b086e28ffbf434499158d18fe6f6d2f,
+        type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 6b086e28ffbf434499158d18fe6f6d2f,
+        type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 6b086e28ffbf434499158d18fe6f6d2f,
+        type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 6b086e28ffbf434499158d18fe6f6d2f,
+        type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 6b086e28ffbf434499158d18fe6f6d2f,
+        type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 6b086e28ffbf434499158d18fe6f6d2f,
+        type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 6b086e28ffbf434499158d18fe6f6d2f,
+        type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 6b086e28ffbf434499158d18fe6f6d2f,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 6b086e28ffbf434499158d18fe6f6d2f,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 6b086e28ffbf434499158d18fe6f6d2f,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 6b086e28ffbf434499158d18fe6f6d2f,
+        type: 3}
+      propertyPath: m_Name
+      value: HouseNull Variant
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 6b086e28ffbf434499158d18fe6f6d2f,
+        type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1151388028547126963, guid: 6b086e28ffbf434499158d18fe6f6d2f,
+        type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.1
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 6b086e28ffbf434499158d18fe6f6d2f, type: 3}
+--- !u!1 &649897370627528284 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 6b086e28ffbf434499158d18fe6f6d2f,
+    type: 3}
+  m_PrefabInstance: {fileID: 415896762779953933}
+  m_PrefabAsset: {fileID: 0}
+--- !u!65 &3939937788388154822
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 649897370627528284}
+  m_Material: {fileID: 0}
+  m_IsTrigger: 0
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Size: {x: 0.9975461, y: 0.10462624, z: 1.0047373}
+  m_Center: {x: 0.0012269616, y: 0.04987973, z: -0.0012519956}
+--- !u!114 &-4527100425556542488
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 649897370627528284}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2f20e326e6a72eb4fa62486e723dd6b4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  tintColor: {r: 1, g: 1, b: 0.8160377, a: 0.18431373}
+  tintStrength: 0.001
+  brightnessBoost: 0.007
+  highlightOnHover: 1
+  highlightChildren: 1
+  useEmission: 1
+  emissionStrength: 0.065
+--- !u!114 &214130575156696616
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 649897370627528284}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: da334972dee55724fa9fc5f79181efe1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  maxResidents: 10
+  spawnInterval: 30
+  residentsPerSpawn: 2
+  carPrefab: {fileID: 201122021345190477, guid: 586f85a1b3b666a47ac9c7fc7c01d3f3,
+    type: 3}
+  carSpawnPoint: {fileID: 0}
+  roadCheckRadius: 10
+  electricityConsumption: 2
+  waterConsumption: 3
+  houseModelPrefab: {fileID: 919132149155446097, guid: b2aa37447aa835a4ab2db89d3a4751f0,
+    type: 3}
+  modelPositionOffset: {x: 0, y: 0, z: 0}
+  modelRotationOffset: {x: 0, y: 0, z: 0}
+  modelScale: {x: 1, y: 3, z: 1}
+  level: 1
+  maxLevel: 3
+  upgradeCosts: e8030000d0070000a00f0000
+  residentsPerLevel: 0a0000000f00000016000000
+  spawnMultiplier:
+  - 1
+  - 0.8
+  - 0.6
+  levelModels:
+  - {fileID: 919132149155446097, guid: b2aa37447aa835a4ab2db89d3a4751f0, type: 3}
+  - {fileID: 919132149155446097, guid: 7c9af78099b33f34188230d325024574, type: 3}
+  - {fileID: 919132149155446097, guid: 51468af623efbeb49845d1885dd5fa70, type: 3}
+  taxPerResident: 10
+  currentResidents: 0
+  hasRoadAccess: 0
+  isActive: 0
+  isBuilt: 0
+  taxTimer: 0
+--- !u!114 &7208837665386046214
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 649897370627528284}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 487b56ea8029cf047b81186c137f8374, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  zoneType: 0
+  maxWorkers: 5
+  taxIncome: 50
+  modelOffset: {x: 0, y: 0, z: 0.1}
+  modelObject: {fileID: 919132149155446097, guid: 6b086e28ffbf434499158d18fe6f6d2f,
+    type: 3}
+  highlightEffect: {fileID: 0}
+  highlightColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
+  straightModel: {fileID: 0}
+  cornerModel: {fileID: 0}
+  tIntersectionModel: {fileID: 0}
+  intersectionModel: {fileID: 0}
+  deadEndModel: {fileID: 0}
+  useCustomScale: 0
+  roadScale: {x: 1, y: 1, z: 1}
+  straightScale: {x: 1, y: 1, z: 1}
+  cornerScale: {x: 1, y: 1, z: 1}
+  tIntersectionScale: {x: 1, y: 1, z: 1}
+  intersectionScale: {x: 1, y: 1, z: 1}
+  deadEndScale: {x: 1, y: 1, z: 1}
+  roadCheckRadius: 2
+  roadLayer:
+    serializedVersion: 2
+    m_Bits: 0

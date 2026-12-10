@@ -1,0 +1,43 @@
+﻿{
+    "source": "ДИАЛОГ-О СЕБЕ",
+    "scene": "1 - A(Lobby)",
+    "componentType": "DialogueSystem",
+    "dialogueLines": [
+        {
+            "text": "А почему я должен тебе это отвечать? Я торговец. ",
+            "useVoice": false,
+            "voiceClipPath": "",
+            "useCustomTextSettings": false,
+            "textSpeed": 0.029999999329447748,
+            "commaPause": 0.10000000149011612,
+            "dotPause": 0.30000001192092898,
+            "emotionPath": "Assets/Texture/WhatsApp Image 2025-04-08 at 22.40.20.png",
+            "translations": [
+                {
+                    "languageCode": "English",
+                    "text": "And why should I answer that for you? I'm a trader."
+                }
+            ],
+            "choices": [],
+            "useEvent": true
+        },
+        {
+            "text": "Миры исследую.",
+            "useVoice": false,
+            "voiceClipPath": "",
+            "useCustomTextSettings": false,
+            "textSpeed": 0.029999999329447748,
+            "commaPause": 0.10000000149011612,
+            "dotPause": 0.30000001192092898,
+            "emotionPath": "Assets/Texture/WhatsApp Image 2025-04-08 at 22.40.20.png",
+            "translations": [
+                {
+                    "languageCode": "English",
+                    "text": "I explore worlds."
+                }
+            ],
+            "choices": [],
+            "useEvent": false
+        }
+    ]
+}

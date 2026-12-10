@@ -1,0 +1,254 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &8212332578714845565
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8212332578714845566}
+  - component: {fileID: 8212332578714845560}
+  - component: {fileID: 8212332578714845562}
+  - component: {fileID: 8212332578714845561}
+  - component: {fileID: 1275367136255263641}
+  m_Layer: 0
+  m_Name: Exchange
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8212332578714845566
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8212332578714845565}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 1306, y: -9.341545, z: 4280}
+  m_LocalScale: {x: 10, y: 10, z: 10}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!65 &8212332578714845560
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8212332578714845565}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 10, y: 10, z: 10}
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &8212332578714845562
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8212332578714845565}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 487b56ea8029cf047b81186c137f8374, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  zoneType: 2
+  maxWorkers: 5
+  taxIncome: 50
+  modelOffset: {x: 0, y: 0, z: 0}
+  modelObject: {fileID: 919132149155446097, guid: 40b6467551d042445bf3ac394d51102b,
+    type: 3}
+  highlightEffect: {fileID: 919132149155446097, guid: 40b6467551d042445bf3ac394d51102b,
+    type: 3}
+  highlightColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
+  straightModel: {fileID: 0}
+  cornerModel: {fileID: 0}
+  tIntersectionModel: {fileID: 0}
+  intersectionModel: {fileID: 0}
+  deadEndModel: {fileID: 0}
+  useCustomScale: 0
+  roadScale: {x: 1, y: 1, z: 1}
+  straightScale: {x: 1, y: 1, z: 1}
+  cornerScale: {x: 1, y: 1, z: 1}
+  tIntersectionScale: {x: 1, y: 1, z: 1}
+  intersectionScale: {x: 1, y: 1, z: 1}
+  deadEndScale: {x: 1, y: 1, z: 1}
+  roadCheckRadius: 2
+  roadLayer:
+    serializedVersion: 2
+    m_Bits: 0
+--- !u!114 &8212332578714845561
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8212332578714845565}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9ecdf8a665c8d434da1e795d3ad7e8af, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  buildingPreset:
+    buildingType: 2
+    displayName: "\u041E\u0431\u043C\u0435\u043D\u043D\u0438\u043A"
+    buildingName: "\u0423\u043D\u0438\u043A\u0430\u043B\u044C\u043D\u043E\u0435 \u0437\u0434\u0430\u043D\u0438\u0435"
+    description: "\u041F\u043E\u0437\u0432\u043E\u043B\u044F\u0435\u0442 \u043E\u0431\u043C\u0435\u043D\u0438\u0432\u0430\u0442\u044C
+      \u0440\u0435\u0441\u0443\u0440\u0441\u044B!"
+    localizedName:
+    - languageCode: English
+      text: Exchange
+    localizedDisplayName:
+    - languageCode: English
+      text: A unique building
+    localizedDescription:
+    - languageCode: English
+      text: Allows you to exchange resources!
+    isDecoration: 0
+    decorationType: 8
+    buildingModel: {fileID: 919132149155446097, guid: 40b6467551d042445bf3ac394d51102b,
+      type: 3}
+    modelScale: {x: 10, y: 10, z: 10}
+    modelPositionOffset: {x: 0, y: 0, z: 0}
+    modelRotationOffset: {x: 0, y: 0, z: 0}
+    spawnProbability: 0.3
+    minCount: 1
+    maxCount: 5
+    useFixedCount: 0
+    requireRoadAccess: 0
+    minDistanceFromRoad: 10
+    minDistanceFromOtherBuildings: 20
+    buildCost: 2000
+    woodCost: 0
+    fuelCost: 0
+    electricityCost: 0
+    maxResidents: 0
+    residentSpawnInterval: 0
+    maxWorkers: 5
+    incomePerWorker: 10
+    goodsProduction: 0
+    electricityConsumption: 0
+    waterConsumption: 0
+    woodConsumption: 0
+    fuelConsumption: 0
+    electricityProduction: 0
+    waterProduction: 0
+    goodsProductionPerWorker: 0
+    woodProduction: 0
+    fuelProduction: 0
+    moneyProduction: 0
+    happinessEffect: 2
+    happinessRadius: 70
+    affectsHappiness: 0
+    decorationBonus: 0
+    providesElectricity: 1
+    providesWater: 0
+    canBeUpgraded: 0
+    maxLevel: 1
+    upgradeCosts: e8030000d0070000a00f0000
+    workersPerLevel: 05000000080000000c000000
+    residentsPerLevel: 0a0000000f00000014000000
+    productionMultiplier:
+    - 1
+    - 1.5
+    - 2
+    consumptionMultiplier:
+    - 1
+    - 1.2
+    - 1.4
+    levelModels: []
+  currentWorkers: 0
+  currentResidents: 0
+  hasRoadAccess: 0
+  isActive: 0
+  isBuilt: 0
+  level: 1
+  allowCoinUpgrade: 1
+  productionTimer: 0
+  resourceTimer: 0
+  happinessTimer: 0
+  roadCheckRadius: 15
+  requireRoadAccess: 1
+  onBuildingBuilt:
+    m_PersistentCalls:
+      m_Calls: []
+  onBuildingActivated:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 11500000, guid: ba4f287f7cb7a1f4dbc6976478da2e17, type: 3}
+        m_TargetAssemblyTypeName: 
+        m_MethodName: 
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: 
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+  onBuildingDeactivated:
+    m_PersistentCalls:
+      m_Calls: []
+  onBuildingUpgraded:
+    m_PersistentCalls:
+      m_Calls: []
+  onBuildingDestroyed:
+    m_PersistentCalls:
+      m_Calls: []
+  activateTags: ActivatedByBuilding
+  deactivateTags: 
+  enableScriptTags: ActivatedByBuilding
+  disableScriptTags: 
+  searchInChildren: 1
+  searchInScene: 1
+  useSearchRadius: 0
+  searchRadius: 50
+  searchInactiveObjects: 1
+  activateOnBuild: 1
+  deactivateOnDemolish: 1
+  applyToChildren: 0
+  activationDelay: 0
+  buildingAnimator: {fileID: 0}
+  buildAnimationName: Build
+  activateAnimationName: Activate
+  deactivateAnimationName: Deactivate
+  buildParticles: {fileID: 0}
+  activationParticles: {fileID: 0}
+  buildSound: {fileID: 0}
+  activationSound: {fileID: 0}
+--- !u!114 &1275367136255263641
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8212332578714845565}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2f20e326e6a72eb4fa62486e723dd6b4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  tintColor: {r: 1, g: 1, b: 0.8160377, a: 0.18431373}
+  tintStrength: 0.001
+  brightnessBoost: 0.007
+  highlightOnHover: 1
+  highlightChildren: 1
+  useEmission: 1
+  emissionStrength: 0.065

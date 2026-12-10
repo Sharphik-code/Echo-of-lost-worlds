@@ -1,0 +1,43 @@
+﻿{
+    "source": "heroes_5 (1)/Табличка: Что написано?",
+    "scene": "1 - A(Lobby)",
+    "componentType": "DialogueSystem",
+    "dialogueLines": [
+        {
+            "text": "НЕ ВХОДИТЬ!",
+            "useVoice": false,
+            "voiceClipPath": "",
+            "useCustomTextSettings": false,
+            "textSpeed": 0.0,
+            "commaPause": 0.10000000149011612,
+            "dotPause": 0.30000001192092898,
+            "emotionPath": "Assets/Texture/heroes.psd",
+            "translations": [
+                {
+                    "languageCode": "English",
+                    "text": "DO NOT ENTER!"
+                }
+            ],
+            "choices": [],
+            "useEvent": false
+        },
+        {
+            "text": "ТУТ ГИЛЬДИЯ!",
+            "useVoice": false,
+            "voiceClipPath": "",
+            "useCustomTextSettings": false,
+            "textSpeed": 0.0,
+            "commaPause": 0.10000000149011612,
+            "dotPause": 0.30000001192092898,
+            "emotionPath": "Assets/Texture/heroes.psd",
+            "translations": [
+                {
+                    "languageCode": "English",
+                    "text": "GUILD HERE!"
+                }
+            ],
+            "choices": [],
+            "useEvent": false
+        }
+    ]
+}

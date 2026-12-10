@@ -1,0 +1,187 @@
+﻿{
+    "source": "ДИАЛОГ КУЛЬТИСТЫ 2",
+    "scene": "1 - A(Lobby)",
+    "componentType": "DialogueSystem",
+    "dialogueLines": [
+        {
+            "text": "Ну что, нашёл этого придурка?",
+            "useVoice": false,
+            "voiceClipPath": "",
+            "useCustomTextSettings": false,
+            "textSpeed": 0.05000000074505806,
+            "commaPause": 0.10000000149011612,
+            "dotPause": 0.30000001192092898,
+            "emotionPath": "Assets/Texture/Гильдист.png",
+            "translations": [
+                {
+                    "languageCode": "English",
+                    "text": "So, did you find that moron?"
+                }
+            ],
+            "choices": [],
+            "useEvent": false
+        },
+        {
+            "text": "Да. Он согласился на поставки.",
+            "useVoice": false,
+            "voiceClipPath": "",
+            "useCustomTextSettings": false,
+            "textSpeed": 0.05000000074505806,
+            "commaPause": 0.10000000149011612,
+            "dotPause": 0.30000001192092898,
+            "emotionPath": "Assets/Texture/Без названия127_20250524214433.png",
+            "translations": [
+                {
+                    "languageCode": "English",
+                    "text": "Yes. He agreed to the supply runs."
+                }
+            ],
+            "choices": [],
+            "useEvent": false
+        },
+        {
+            "text": "А чего же ты его сюда не привёл?",
+            "useVoice": false,
+            "voiceClipPath": "",
+            "useCustomTextSettings": false,
+            "textSpeed": 0.05000000074505806,
+            "commaPause": 0.10000000149011612,
+            "dotPause": 0.30000001192092898,
+            "emotionPath": "Assets/Texture/Гильдист.png",
+            "translations": [
+                {
+                    "languageCode": "English",
+                    "text": "Then why didn't you bring him here?"
+                }
+            ],
+            "choices": [],
+            "useEvent": false
+        },
+        {
+            "text": "Он не пошёл со мной.",
+            "useVoice": false,
+            "voiceClipPath": "",
+            "useCustomTextSettings": false,
+            "textSpeed": 0.05000000074505806,
+            "commaPause": 0.10000000149011612,
+            "dotPause": 0.30000001192092898,
+            "emotionPath": "Assets/Texture/Без названия127_20250524211300.png",
+            "translations": [
+                {
+                    "languageCode": "English",
+                    "text": "He wouldn't come with me."
+                }
+            ],
+            "choices": [],
+            "useEvent": false
+        },
+        {
+            "text": "Ну и почему ты его не заставил? Он бы у нас поплясал...",
+            "useVoice": false,
+            "voiceClipPath": "",
+            "useCustomTextSettings": false,
+            "textSpeed": 0.05000000074505806,
+            "commaPause": 0.10000000149011612,
+            "dotPause": 0.30000001192092898,
+            "emotionPath": "Assets/Texture/Гильдист.png",
+            "translations": [
+                {
+                    "languageCode": "English",
+                    "text": "Well, why didn't you make him? We would've made him dance..."
+                }
+            ],
+            "choices": [],
+            "useEvent": false
+        },
+        {
+            "text": "На самом деле он убежал сразу после согласия.",
+            "useVoice": false,
+            "voiceClipPath": "",
+            "useCustomTextSettings": false,
+            "textSpeed": 0.05000000074505806,
+            "commaPause": 0.10000000149011612,
+            "dotPause": 0.30000001192092898,
+            "emotionPath": "Assets/Texture/Без названия127_20250524211201.png",
+            "translations": [
+                {
+                    "languageCode": "English",
+                    "text": "Actually, he ran off right after he agreed."
+                }
+            ],
+            "choices": [],
+            "useEvent": false
+        },
+        {
+            "text": "Ладно, найдём его.",
+            "useVoice": false,
+            "voiceClipPath": "",
+            "useCustomTextSettings": false,
+            "textSpeed": 0.05000000074505806,
+            "commaPause": 0.10000000149011612,
+            "dotPause": 0.30000001192092898,
+            "emotionPath": "Assets/Texture/Гильдист.png",
+            "translations": [
+                {
+                    "languageCode": "English",
+                    "text": "Fine, we'll find him."
+                }
+            ],
+            "choices": [],
+            "useEvent": false
+        },
+        {
+            "text": "А что он сделал?",
+            "useVoice": false,
+            "voiceClipPath": "",
+            "useCustomTextSettings": false,
+            "textSpeed": 0.05000000074505806,
+            "commaPause": 0.10000000149011612,
+            "dotPause": 0.30000001192092898,
+            "emotionPath": "Assets/Texture/Без названия127_20250524214433.png",
+            "translations": [
+                {
+                    "languageCode": "English",
+                    "text": "And what did he do?"
+                }
+            ],
+            "choices": [],
+            "useEvent": false
+        },
+        {
+            "text": "Это не должно тебя волновать. Держи камень.",
+            "useVoice": false,
+            "voiceClipPath": "",
+            "useCustomTextSettings": false,
+            "textSpeed": 0.05000000074505806,
+            "commaPause": 0.10000000149011612,
+            "dotPause": 0.30000001192092898,
+            "emotionPath": "Assets/Texture/Гильдист.png",
+            "translations": [
+                {
+                    "languageCode": "English",
+                    "text": "That shouldn't concern you. Here, take the stone."
+                }
+            ],
+            "choices": [],
+            "useEvent": true
+        },
+        {
+            "text": "Только попробуй не верни!",
+            "useVoice": false,
+            "voiceClipPath": "",
+            "useCustomTextSettings": false,
+            "textSpeed": 0.05000000074505806,
+            "commaPause": 0.10000000149011612,
+            "dotPause": 0.30000001192092898,
+            "emotionPath": "Assets/Texture/Гильдист.png",
+            "translations": [
+                {
+                    "languageCode": "English",
+                    "text": "Just try not coming back!"
+                }
+            ],
+            "choices": [],
+            "useEvent": false
+        }
+    ]
+}

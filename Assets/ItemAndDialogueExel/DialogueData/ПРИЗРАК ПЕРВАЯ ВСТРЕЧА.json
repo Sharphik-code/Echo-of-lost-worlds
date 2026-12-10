@@ -1,0 +1,250 @@
+﻿{
+    "source": "ПРИЗРАК ПЕРВАЯ ВСТРЕЧА",
+    "scene": "1 - A(Lobby)",
+    "componentType": "DialogueSystem",
+    "dialogueLines": [
+        {
+            "text": "Эй, ты! Путник! Стой! Не подходи ближе!",
+            "useVoice": false,
+            "voiceClipPath": "",
+            "useCustomTextSettings": false,
+            "textSpeed": 0.029999999329447748,
+            "commaPause": 0.10000000149011612,
+            "dotPause": 0.30000001192092898,
+            "emotionPath": "Assets/Texture/Текстуры2.psd",
+            "translations": [
+                {
+                    "languageCode": "English",
+                    "text": "Hey, you! Traveler! Stop! Don't come any closer!"
+                }
+            ],
+            "choices": [],
+            "useEvent": false
+        },
+        {
+            "text": "Туда? Серьезно? У тебя совсем нет инстинкта самосохранения?",
+            "useVoice": false,
+            "voiceClipPath": "",
+            "useCustomTextSettings": false,
+            "textSpeed": 0.029999999329447748,
+            "commaPause": 0.10000000149011612,
+            "dotPause": 0.30000001192092898,
+            "emotionPath": "Assets/Texture/Текстуры2.psd",
+            "translations": [
+                {
+                    "languageCode": "English",
+                    "text": "In there? Seriously? Do you have no sense of self-preservation at all?"
+                }
+            ],
+            "choices": [
+                {
+                    "choiceText": "Почему?..",
+                    "translations": [
+                        {
+                            "languageCode": "English",
+                            "text": "Why?.."
+                        }
+                    ],
+                    "responseLines": []
+                }
+            ],
+            "useEvent": false
+        },
+        {
+            "text": "Ты похоже не местный, раз не знаешь,что от туда НИКТО не возвращался.",
+            "useVoice": false,
+            "voiceClipPath": "",
+            "useCustomTextSettings": false,
+            "textSpeed": 0.029999999329447748,
+            "commaPause": 0.10000000149011612,
+            "dotPause": 0.30000001192092898,
+            "emotionPath": "Assets/Texture/Текстуры2.psd",
+            "translations": [
+                {
+                    "languageCode": "English",
+                    "text": "You're clearly not from around here, if you don't know that NO ONE has ever come back from there."
+                }
+            ],
+            "choices": [
+                {
+                    "choiceText": "Я хочу туда!",
+                    "translations": [
+                        {
+                            "languageCode": "English",
+                            "text": "I want to go there!"
+                        }
+                    ],
+                    "responseLines": [
+                        {
+                            "text": "Слушай, почему ты такой настойчивый?!",
+                            "useVoice": false,
+                            "voiceClipPath": "",
+                            "useCustomTextSettings": false,
+                            "textSpeed": 0.0,
+                            "commaPause": 0.0,
+                            "dotPause": 0.0,
+                            "emotionPath": "Assets/Texture/Текстуры2.psd",
+                            "translations": [
+                                {
+                                    "languageCode": "English",
+                                    "text": "Listen, why are you so persistent?!"
+                                }
+                            ],
+                            "choices": [],
+                            "useEvent": false
+                        },
+                        {
+                            "text": "Раз уж ты решился туда идти из-за любопытности, или из-за собственной глупости, то хоть не иди туда без оружия!",
+                            "useVoice": false,
+                            "voiceClipPath": "",
+                            "useCustomTextSettings": false,
+                            "textSpeed": 0.0,
+                            "commaPause": 0.0,
+                            "dotPause": 0.0,
+                            "emotionPath": "Assets/Texture/Текстуры2.psd",
+                            "translations": [
+                                {
+                                    "languageCode": "English",
+                                    "text": "If you've made up your mind to go there—whether out of curiosity or your own stupidity—at least don't go in there unarmed!"
+                                }
+                            ],
+                            "choices": [],
+                            "useEvent": false
+                        }
+                    ]
+                },
+                {
+                    "choiceText": "Ну ладно... ",
+                    "translations": [
+                        {
+                            "languageCode": "English",
+                            "text": "Alright then..."
+                        }
+                    ],
+                    "responseLines": [
+                        {
+                            "text": "Что предложить можешь?",
+                            "useVoice": false,
+                            "voiceClipPath": "",
+                            "useCustomTextSettings": false,
+                            "textSpeed": 0.0,
+                            "commaPause": 0.0,
+                            "dotPause": 0.0,
+                            "emotionPath": "Assets/Texture/Без названия127_20250524211300.png",
+                            "translations": [
+                                {
+                                    "languageCode": "English",
+                                    "text": "What can you offer?"
+                                }
+                            ],
+                            "choices": [],
+                            "useEvent": false
+                        }
+                    ]
+                }
+            ],
+            "useEvent": false
+        },
+        {
+            "text": "Я могу тебе предложить прекрасное железо. Клинки, что не треснут от первой же встречи с тем, что находится по ту сторону. Щиты, что выдержат не один удар.",
+            "useVoice": false,
+            "voiceClipPath": "",
+            "useCustomTextSettings": false,
+            "textSpeed": 0.029999999329447748,
+            "commaPause": 0.10000000149011612,
+            "dotPause": 0.30000001192092898,
+            "emotionPath": "Assets/Texture/Текстуры2.psd",
+            "translations": [
+                {
+                    "languageCode": "English",
+                    "text": "I can offer you some fine iron. Blades that won't crack at the first encounter with whatever lies on the other side. Shields that will withstand more than a single blow."
+                }
+            ],
+            "choices": [],
+            "useEvent": false
+        },
+        {
+            "text": "Могу продать тебе все это за копейки!",
+            "useVoice": false,
+            "voiceClipPath": "",
+            "useCustomTextSettings": false,
+            "textSpeed": 0.029999999329447748,
+            "commaPause": 0.10000000149011612,
+            "dotPause": 0.30000001192092898,
+            "emotionPath": "Assets/Texture/Текстуры2.psd",
+            "translations": [
+                {
+                    "languageCode": "English",
+                    "text": "I can sell you all of this for pennies!"
+                }
+            ],
+            "choices": [
+                {
+                    "choiceText": "У меня нет денег... ",
+                    "translations": [
+                        {
+                            "languageCode": "English",
+                            "text": "I have no money..."
+                        }
+                    ],
+                    "responseLines": []
+                }
+            ],
+            "useEvent": false
+        },
+        {
+            "text": "Ну тогда я готов отдать это добро за одну услугу...",
+            "useVoice": false,
+            "voiceClipPath": "",
+            "useCustomTextSettings": false,
+            "textSpeed": 0.029999999329447748,
+            "commaPause": 0.10000000149011612,
+            "dotPause": 0.30000001192092898,
+            "emotionPath": "Assets/Texture/Текстуры2.psd",
+            "translations": [
+                {
+                    "languageCode": "English",
+                    "text": "Well then, I'm willing to part with these goods for one favor..."
+                }
+            ],
+            "choices": [],
+            "useEvent": true
+        },
+        {
+            "text": "Приходи ко мне, я буду стоять на юге...",
+            "useVoice": false,
+            "voiceClipPath": "",
+            "useCustomTextSettings": false,
+            "textSpeed": 0.029999999329447748,
+            "commaPause": 0.10000000149011612,
+            "dotPause": 0.30000001192092898,
+            "emotionPath": "Assets/Texture/Текстуры2.psd",
+            "translations": [
+                {
+                    "languageCode": "English",
+                    "text": "Come find me. I'll be stationed to the south..."
+                }
+            ],
+            "choices": [],
+            "useEvent": true
+        },
+        {
+            "text": "Жду тебя...",
+            "useVoice": false,
+            "voiceClipPath": "",
+            "useCustomTextSettings": false,
+            "textSpeed": 0.029999999329447748,
+            "commaPause": 0.10000000149011612,
+            "dotPause": 0.30000001192092898,
+            "emotionPath": "Assets/Texture/Текстуры2.psd",
+            "translations": [
+                {
+                    "languageCode": "English",
+                    "text": "I'll be waiting for you..."
+                }
+            ],
+            "choices": [],
+            "useEvent": true
+        }
+    ]
+}

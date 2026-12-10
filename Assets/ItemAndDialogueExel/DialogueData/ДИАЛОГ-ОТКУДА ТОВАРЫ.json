@@ -1,0 +1,43 @@
+﻿{
+    "source": "ДИАЛОГ-ОТКУДА ТОВАРЫ",
+    "scene": "1 - A(Lobby)",
+    "componentType": "DialogueSystem",
+    "dialogueLines": [
+        {
+            "text": "В разных мирах, мало кто так может.",
+            "useVoice": false,
+            "voiceClipPath": "",
+            "useCustomTextSettings": false,
+            "textSpeed": 0.029999999329447748,
+            "commaPause": 0.10000000149011612,
+            "dotPause": 0.30000001192092898,
+            "emotionPath": "Assets/Texture/WhatsApp Image 2025-04-08 at 22.40.20.png",
+            "translations": [
+                {
+                    "languageCode": "English",
+                    "text": "Across different worlds. Not many can do that."
+                }
+            ],
+            "choices": [],
+            "useEvent": true
+        },
+        {
+            "text": "Монополист в этом деле. ",
+            "useVoice": false,
+            "voiceClipPath": "",
+            "useCustomTextSettings": false,
+            "textSpeed": 0.029999999329447748,
+            "commaPause": 0.10000000149011612,
+            "dotPause": 0.30000001192092898,
+            "emotionPath": "Assets/Texture/WhatsApp Image 2025-04-08 at 22.40.20.png",
+            "translations": [
+                {
+                    "languageCode": "English",
+                    "text": "A monopolist in that line of work."
+                }
+            ],
+            "choices": [],
+            "useEvent": false
+        }
+    ]
+}

@@ -1,0 +1,79 @@
+﻿{
+    "source": "ДИАЛОГ-КАК ТЫ ПЕРЕМЕЩАЕШЬСЯ ПО МИРАМ? ",
+    "scene": "1 - A(Lobby)",
+    "componentType": "DialogueSystem",
+    "dialogueLines": [
+        {
+            "text": "Скажу одно: ",
+            "useVoice": false,
+            "voiceClipPath": "",
+            "useCustomTextSettings": false,
+            "textSpeed": 0.029999999329447748,
+            "commaPause": 0.10000000149011612,
+            "dotPause": 0.30000001192092898,
+            "emotionPath": "Assets/Texture/WhatsApp Image 2025-04-08 at 22.40.20.png",
+            "translations": [
+                {
+                    "languageCode": "English",
+                    "text": "I'll say one thing:"
+                }
+            ],
+            "choices": [],
+            "useEvent": true
+        },
+        {
+            "text": "Магия. ",
+            "useVoice": false,
+            "voiceClipPath": "",
+            "useCustomTextSettings": false,
+            "textSpeed": 0.029999999329447748,
+            "commaPause": 0.10000000149011612,
+            "dotPause": 0.30000001192092898,
+            "emotionPath": "Assets/Texture/WhatsApp Image 2025-04-08 at 22.40.20.png",
+            "translations": [
+                {
+                    "languageCode": "English",
+                    "text": "Magic."
+                }
+            ],
+            "choices": [],
+            "useEvent": false
+        },
+        {
+            "text": "Больше не скажу.",
+            "useVoice": false,
+            "voiceClipPath": "",
+            "useCustomTextSettings": false,
+            "textSpeed": 0.029999999329447748,
+            "commaPause": 0.10000000149011612,
+            "dotPause": 0.30000001192092898,
+            "emotionPath": "Assets/Texture/WhatsApp Image 2025-04-08 at 22.40.20.png",
+            "translations": [
+                {
+                    "languageCode": "English",
+                    "text": "I won't say more."
+                }
+            ],
+            "choices": [],
+            "useEvent": false
+        },
+        {
+            "text": "Только если ты, конечно, не будешь скупать у меня все товары... ",
+            "useVoice": false,
+            "voiceClipPath": "",
+            "useCustomTextSettings": false,
+            "textSpeed": 0.029999999329447748,
+            "commaPause": 0.10000000149011612,
+            "dotPause": 0.30000001192092898,
+            "emotionPath": "Assets/Texture/WhatsApp Image 2025-04-08 at 22.40.20.png",
+            "translations": [
+                {
+                    "languageCode": "English",
+                    "text": "That is, unless you're planning to buy up all my goods..."
+                }
+            ],
+            "choices": [],
+            "useEvent": false
+        }
+    ]
+}
